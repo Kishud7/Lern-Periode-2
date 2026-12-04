@@ -1,5 +1,7 @@
 ﻿using System;
 
+MainMenu:
+
 Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
 Console.WriteLine("Minecraft Random Item Generator:");
 Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -11,6 +13,8 @@ int gamemode = Convert.ToInt32(Console.ReadLine());
 
 if (gamemode == 1)
 {
+DimensionMenu:
+
     Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
     Console.WriteLine("Survival:");
     Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -19,7 +23,13 @@ if (gamemode == 1)
     Console.WriteLine("Overworld Dimension = 1");
     Console.WriteLine("Nether Dimension = 2");
     Console.WriteLine("End Dimension = 3");
+    Console.WriteLine("Back = 0");
     int dimension = Convert.ToInt32(Console.ReadLine());
+
+    if (dimension == 0)
+    {
+        goto MainMenu;
+    }
 
     if (dimension == 1)
     {
@@ -32,7 +42,13 @@ if (gamemode == 1)
         Console.WriteLine("Medium = 2");
         Console.WriteLine("Hard = 3");
         Console.WriteLine("Random = 4");
+        Console.WriteLine("Back = 0");
         int OverworldDifficulty = Convert.ToInt32(Console.ReadLine());
+
+        if (OverworldDifficulty == 0)
+        {
+            goto DimensionMenu;
+        }
 
         if (OverworldDifficulty == 1)
         {
@@ -77,8 +93,8 @@ if (gamemode == 1)
             int num = random.Next(0, SurvivalOverworldRandom.Length);
             Console.WriteLine("Your random item is: " + SurvivalOverworldRandom[num]);
         }
-
     }
+
     if (dimension == 2)
     {
         Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -90,7 +106,13 @@ if (gamemode == 1)
         Console.WriteLine("Medium = 2");
         Console.WriteLine("Hard = 3");
         Console.WriteLine("Random = 4");
+        Console.WriteLine("Back = 0");
         int NetherDifficulty = Convert.ToInt32(Console.ReadLine());
+
+        if (NetherDifficulty == 0)
+        {
+            goto DimensionMenu;
+        }
 
         if (NetherDifficulty == 1)
         {
@@ -135,8 +157,8 @@ if (gamemode == 1)
             int num = random.Next(0, SurvivalNetherRandom.Length);
             Console.WriteLine("Your random item is: " + SurvivalNetherRandom[num]);
         }
-
     }
+
     if (dimension == 3)
     {
         Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -148,7 +170,13 @@ if (gamemode == 1)
         Console.WriteLine("Medium = 2");
         Console.WriteLine("Hard = 3");
         Console.WriteLine("Random = 4");
+        Console.WriteLine("Back = 0");
         int EndDifficulty = Convert.ToInt32(Console.ReadLine());
+
+        if (EndDifficulty == 0)
+        {
+            goto DimensionMenu;
+        }
 
         if (EndDifficulty == 1)
         {
@@ -194,28 +222,31 @@ if (gamemode == 1)
             Console.WriteLine("Your random item is: " + SurvivalEndRandom[num]);
         }
     }
-    if (gamemode == 2)
+}
+
+if (gamemode == 2)
+{
+    Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
+    Console.WriteLine("Creative:");
+    Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
+    Console.WriteLine(" ");
+    Console.WriteLine("Random = 1");
+    Console.WriteLine("Back = 0");
+    int CreativeSelection = Convert.ToInt32(Console.ReadLine());
+
+    if (CreativeSelection == 0)
     {
-        Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
-        Console.WriteLine("Creative:");
-        Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
-        Console.WriteLine(" ");
-        Console.WriteLine("Random 1");
-        int CreativeSelection = Convert.ToInt32(Console.ReadLine());
-
-
-
-        if (CreativeSelection == 1)
-        {
-            Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
-            Console.WriteLine("Random:");
-            Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
-            string[] CreativeRandom = File.ReadAllLines("CreativeItems.txt");
-            Random random = new Random();
-            int num = random.Next(0, CreativeRandom.Length);
-            Console.WriteLine("Your random item is: " + CreativeRandom[num]);
-        }
-
+        goto MainMenu;
     }
 
+    if (CreativeSelection == 1)
+    {
+        Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
+        Console.WriteLine("Random:");
+        Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
+        string[] CreativeRandom = File.ReadAllLines("CreativeItems.txt");
+        Random random = new Random();
+        int num = random.Next(0, CreativeRandom.Length);
+        Console.WriteLine("Your random item is: " + CreativeRandom[num]);
+    }
 }
