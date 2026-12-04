@@ -112,7 +112,10 @@ Heute habe ich ...
 - [x] End-Items mit den Schwierigkeitsgraden Easy, Medium und Hard sowie der Option für eine direkte zufällige Item-Auswahl in den Code integriert.
 
 ## Auf 4.12.2026
-- [ ] Eine Zurück-Funktion mit der Taste 0 einbauen, damit man zum vorherigen Menü zurückkehren kann.
+- [ ] Eine Zurück Funktion mit der Taste 0 einbauen, damit man zum vorherigen Menü zurückkehren kann.
 - [ ] Den Code übersichtlicher gestalten und besser strukturieren.
 - [ ] Kommentare im Code hinzufügen, damit man die einzelnen Funktionen besser versteht.
 - [ ] Alle neuen Minecraft Items aus dem Ice Drop hinzufügen und den Schwierigkeitsgraden zuordnen.
+
+## HA 04.12.2026
+- [x] Ich habe die Zurück Funktion eingebaut. Wenn man aus Versehen etwas Falsches auswählt, kann man jetzt einfach mit der Taste 0 zurückgehen, ohne das Programm neu starten zu müssen.
