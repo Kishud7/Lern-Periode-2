@@ -1,5 +1,6 @@
 ﻿using System;
 
+// MainMenu, in dem man zwischen Survival und Creative wählen kann
 MainMenu:
 
 Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -11,6 +12,7 @@ Console.WriteLine("Survival = 1");
 Console.WriteLine("Creative = 2");
 int gamemode = Convert.ToInt32(Console.ReadLine());
 
+// Prüft, ob Survival ausgewählt wurde
 if (gamemode == 1)
 {
 DimensionMenu:
@@ -31,6 +33,7 @@ DimensionMenu:
         goto MainMenu;
     }
 
+    // Prüft, ob der Overworld Dimension ausgewählt wurde
     if (dimension == 1)
     {
         Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -45,11 +48,13 @@ DimensionMenu:
         Console.WriteLine("Back = 0");
         int OverworldDifficulty = Convert.ToInt32(Console.ReadLine());
 
+        // Geht zurück zur Dimensionsauswahl
         if (OverworldDifficulty == 0)
         {
             goto DimensionMenu;
         }
 
+        // Prüft, ob Easy ausgewählt wurde
         if (OverworldDifficulty == 1)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -61,6 +66,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalOverworldEasy[num]);
         }
 
+        // Prüft, ob Medium ausgewählt wurde
         if (OverworldDifficulty == 2)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -72,6 +78,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalOverworldMedium[num]);
         }
 
+        // Prüft, ob Hard ausgewählt wurde
         if (OverworldDifficulty == 3)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -83,6 +90,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalOverworldHard[num]);
         }
 
+        // Prüft, Random ausgewählt wurde
         if (OverworldDifficulty == 4)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -95,6 +103,7 @@ DimensionMenu:
         }
     }
 
+    // Prüft, ob der Nether Dimension ausgewählt wurde
     if (dimension == 2)
     {
         Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -109,11 +118,13 @@ DimensionMenu:
         Console.WriteLine("Back = 0");
         int NetherDifficulty = Convert.ToInt32(Console.ReadLine());
 
+        // Geht zurück zur Dimensionsauswahl
         if (NetherDifficulty == 0)
         {
             goto DimensionMenu;
         }
 
+        // Prüft, ob Easy ausgewählt wurde
         if (NetherDifficulty == 1)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -125,6 +136,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalNetherEasy[num]);
         }
 
+        // Prüft, ob Medium ausgewählt wurde
         if (NetherDifficulty == 2)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -136,6 +148,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalNetherMedium[num]);
         }
 
+        // Prüft, ob Hard ausgewählt wurde
         if (NetherDifficulty == 3)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -147,6 +160,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalNetherHard[num]);
         }
 
+        // Prüft, Random ausgewählt wurde
         if (NetherDifficulty == 4)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -159,6 +173,7 @@ DimensionMenu:
         }
     }
 
+    // Prüft, ob der End Dimension ausgewählt wurde
     if (dimension == 3)
     {
         Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -173,11 +188,13 @@ DimensionMenu:
         Console.WriteLine("Back = 0");
         int EndDifficulty = Convert.ToInt32(Console.ReadLine());
 
+        // Geht zurück zur Dimensionsauswahl
         if (EndDifficulty == 0)
         {
             goto DimensionMenu;
         }
 
+        // Prüft, ob Easy ausgewählt wurde
         if (EndDifficulty == 1)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -189,6 +206,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalEndEasy[num]);
         }
 
+        // Prüft, ob Medium ausgewählt wurde
         if (EndDifficulty == 2)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -200,6 +218,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalEndMedium[num]);
         }
 
+        // Prüft, ob Hard ausgewählt wurde
         if (EndDifficulty == 3)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -211,6 +230,7 @@ DimensionMenu:
             Console.WriteLine("Your random item is: " + SurvivalEndHard[num]);
         }
 
+        // Prüft, Random ausgewählt wurde
         if (EndDifficulty == 4)
         {
             Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -224,6 +244,7 @@ DimensionMenu:
     }
 }
 
+// Prüft, ob Creative ausgewählt wurde
 if (gamemode == 2)
 {
     Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
@@ -234,11 +255,13 @@ if (gamemode == 2)
     Console.WriteLine("Back = 0");
     int CreativeSelection = Convert.ToInt32(Console.ReadLine());
 
+    // Geht zurück zum MainMenu, wenn man 0 eingibt
     if (CreativeSelection == 0)
     {
         goto MainMenu;
     }
 
+    // Prüft, Random ausgewählt wurde
     if (CreativeSelection == 1)
     {
         Console.WriteLine("-------------------------------------------------------------------------------------------------------------------------------------");
