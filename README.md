@@ -119,3 +119,14 @@ Heute habe ich ...
 
 ## HA 04.12.2026
 - [x] Ich habe die Zurück Funktion eingebaut. Wenn man aus Versehen etwas Falsches auswählt, kann man jetzt einfach mit der Taste 0 zurückgehen, ohne das Programm neu starten zu müssen.
+
+## 04.12.2026
+- [x] Ich habe meinen Code übersichtlicher gestaltet und besser strukturiert.
+- [x] Ich habe Kommentare hinzugefügt, damit man den Code besser versteht.
+- [x] Ich habe die neuen Minecraft-Items aus dem Ice Drop hinzugefügt und den passenden Schwierigkeitsgraden zugeordnet.
+
+## Auf 11.12.2026
+- [ ] Den Minecraft Random Item Generator mit Freunden testen und mögliche Fehler beheben und mein Projekt abschliessen.
+- [ ] Nach Ideen für ein neues Projekt suchen.
+- [ ] Mit dem PAP beginnen.
+- [ ] Mit der Planung nach der IPERKA Methode beginnen.
