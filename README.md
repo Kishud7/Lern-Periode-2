@@ -136,3 +136,14 @@ Heute habe ich ...
 - [x] Mein Projekt abgeschlossen.
 - [x] Eine Idee für mein nächstes Programmierprojekt gefunden: ein Tic-Tac-Toe-Spiel.
 - [ ] Mit der Planung und Programmierung meines Tic-Tac-Toe-Spiels beginnen.
+
+## 11.12.2026
+- [x] Heute habe ich den IPERKA und den Programmablaufplan (PAP) für mein Tic-Tac-Toe-Projekt erstellt.
+ 
+## Auf nächstes mal
+- [ ] Ich informiere mich über die Spielregeln und erstelle einen IPERKA sowie einen Programmablaufplan (PAP).
+- [ ] Ich programmiere ein Spielfeld mit 3 × 3 Feldern und zeige es im Programm an.
+- [ ] Ich programmiere die Auswahl der freien Felder und den Wechsel zwischen Spieler X und Spieler O.
+- [ ] Ich programmiere die Überprüfung, ob ein Spieler gewonnen hat oder ein Unentschieden vorliegt.
+- [ ] Ich teste das Spiel mit meinen Freunden, überprüfe die Funktionen und behebe mögliche Fehler.
+- [ ] Ich dokumentiere das fertige Spiel, werte mein Projekt aus und überlege, was ich verbessern könnte.
