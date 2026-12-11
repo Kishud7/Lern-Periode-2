@@ -130,3 +130,9 @@ Heute habe ich ...
 - [ ] Nach Ideen für ein neues Projekt suchen.
 - [ ] Mit dem PAP beginnen.
 - [ ] Mit der Planung nach der IPERKA Methode beginnen.
+
+## 11.12.2026
+- [x] Meinen Minecraft Random Item Generator fertiggestellt und mit meinen Freunden erfolgreich getestet.
+- [x] Mein Projekt abgeschlossen.
+- [x] Eine Idee für mein nächstes Programmierprojekt gefunden: ein Tic-Tac-Toe-Spiel.
+- [ ] Mit der Planung und Programmierung meines Tic-Tac-Toe-Spiels beginnen.
