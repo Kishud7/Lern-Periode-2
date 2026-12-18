@@ -147,3 +147,17 @@ Heute habe ich ...
 - [ ] Ich programmiere die Überprüfung, ob ein Spieler gewonnen hat oder ein Unentschieden vorliegt.
 - [ ] Ich teste das Spiel mit meinen Freunden, überprüfe die Funktionen und behebe mögliche Fehler.
 - [ ] Ich dokumentiere das fertige Spiel, werte mein Projekt aus und überlege, was ich verbessern könnte.
+
+## 18.12.2026
+Am Anfang habe ich mir ein YouTube Video von Bro Code angeschaut und mich mit den Spielregeln von Tic-Tac-Toe beschäftigt. Dabei habe ich gelernt, wie die continue-Anweisung funktioniert und wie ich mit einer bool Methode überprüfen kann, ob jemand gewonnen hat. Link --> https://www.youtube.com/watch?v=wxznTygnRfQ (nicht das ganze video)
+
+Danach habe ich versucht, das Lizenzproblem bei Visual Studio zu lösen, was leider auch nach mehreren Versuchen nicht geklappt hat. Da ich nicht mehr viel Zeit bis zur Abgabe hatte, habe ich den Code direkt in einer TXT-Datei geschrieben. Dabei habe ich ChatGPT (GPT-6.3 Astra) als Unterstützung beim Programmieren und zur Überprüfung des Codes verwendet, weil ich selber nicht austesten konnte.
+
+- [x] Über die Spielregeln informiert und IPERKA sowie PAP erstellt.
+- [x] Ein Spielfeld mit 3 × 3 Feldern programmiert.
+- [x] Die Feldauswahl und den Spielerwechsel programmiert.
+- [x] Die Überprüfung auf Gewinn und Unentschieden programmiert.
+
+Probleme:
+- [ ] Aufgrund des Lizenzproblems bei Visual Studio konnte ich das Spiel nicht mit meinen Freunden testen und mögliche Fehler beheben.
+- [ ] Da ich das Spiel nicht ausführen konnte, konnte ich das Projekt nicht vollständig auswerten und abschliessen.
