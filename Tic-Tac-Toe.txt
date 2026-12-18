@@ -1,0 +1,83 @@
+class Program
+{
+    static void Main()
+    {
+        // Spielfeld mit 9 Feldern
+        char[] board = { '1', '2', '3', '4', '5', '6', '7', '8', '9' };
+        char player = 'X';
+        int moves = 0;
+
+        Console.WriteLine("Willkommen bei Tic-Tac-Toe!");
+
+        while (moves < 9)
+        {
+            ShowBoard(board);
+
+            Console.Write("Spieler " + player + ", waehle ein Feld (1-9): ");
+            var input = Console.ReadLine();
+
+            if (input == null)
+                return;
+
+            // Nur eine einzelne Ziffer von 1 bis 9 zulassen
+            if (input.Length != 1 || input[0] < '1' || input[0] > '9')
+            {
+                Console.WriteLine("Bitte gib eine Zahl von 1 bis 9 ein.");
+                continue;
+            }
+
+            int choice = Convert.ToInt32(input);
+
+            // Pruefen, ob das Feld bereits belegt ist
+            if (board[choice - 1] == 'X' || board[choice - 1] == 'O')
+            {
+                Console.WriteLine("Dieses Feld ist bereits belegt!");
+                continue;
+            }
+
+            board[choice - 1] = player;
+            moves++;
+
+            // Gewinner pruefen
+            if (CheckWin(board, player))
+            {
+                ShowBoard(board);
+                Console.WriteLine("Spieler " + player + " hat gewonnen!");
+                return;
+            }
+
+            // Spieler wechseln
+            if (player == 'X')
+                player = 'O';
+            else
+                player = 'X';
+        }
+
+        ShowBoard(board);
+        Console.WriteLine("Unentschieden!");
+    }
+
+    static void ShowBoard(char[] board)
+    {
+        Console.WriteLine();
+        Console.WriteLine(board[0] + " | " + board[1] + " | " + board[2]);
+        Console.WriteLine("--+---+--");
+        Console.WriteLine(board[3] + " | " + board[4] + " | " + board[5]);
+        Console.WriteLine("--+---+--");
+        Console.WriteLine(board[6] + " | " + board[7] + " | " + board[8]);
+        Console.WriteLine();
+    }
+
+    static bool CheckWin(char[] board, char player)
+    {
+        // Drei Reihen, drei Spalten und zwei Diagonalen
+        return (board[0] == player && board[1] == player && board[2] == player) ||
+               (board[3] == player && board[4] == player && board[5] == player) ||
+               (board[6] == player && board[7] == player && board[8] == player) ||
+               (board[0] == player && board[3] == player && board[6] == player) ||
+               (board[1] == player && board[4] == player && board[7] == player) ||
+               (board[2] == player && board[5] == player && board[8] == player) ||
+               (board[0] == player && board[4] == player && board[8] == player) ||
+               (board[2] == player && board[4] == player && board[6] == player);
+    }
+}
